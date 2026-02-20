@@ -1,6 +1,6 @@
 import { io } from 'socket.io-client';
 
-const SOCKET_URL = 'http://localhost:5000';
+const SOCKET_URL = 'https://real-time-expert-session-booking-system.onrender.com';
 
 const socket = io(SOCKET_URL, {
     autoConnect: true,
